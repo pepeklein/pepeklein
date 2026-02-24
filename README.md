@@ -1,14 +1,6 @@
 <h1 align="center">Pedro Klein</h1>
-<h3 align="center">Back-end developer</h3>
 
 🫀 Passionate about solving problems through technology, I currently work as a Business Systems Analyst helping companies optimize their processes and systems.
-
-💻 I’m now shifting gears towards Software Engineering, where I can combine my analytical mindset with hands-on coding. I'm deepening my knowledge in JavaScript, Python, Node.js, React, Angular and cloud platforms like Azure and AWS, with a strong focus on back-end and API development.
-
-🧠 I’m a curious learner and always looking for better ways to build reliable and scalable solutions. My goal is to create meaningful applications that make a difference.
-
-🚀 Let’s connect and build something awesome!
-
 
 ## Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrofernandesklein) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pedrofernandesklein@gmail.com) 
@@ -47,6 +39,3 @@
 #### 🎨 Design & UI
 ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-## Stats:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=pepeklein&theme=aura&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
