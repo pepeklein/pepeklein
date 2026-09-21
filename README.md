@@ -12,16 +12,12 @@
 
 I like the moment when a vague problem starts to take shape.
 
-Understanding what is actually wrong, questioning the obvious solution, sketching something better, designing how it should feel, and then making it real.
+Understanding what is actually wrong, questioning the obvious solution, sketching something better, designing how it should feel, and then making it real. That's the part I enjoy most.
 
-**That's the part I enjoy most.**
+I care about the whole product, not only whether the code works, but whether the idea makes sense, the experience feels right, and the final result is something people actually want to use.
 
-I care about the whole product — not only whether the code works, but whether the idea makes sense, the experience feels right, and the final result is something people actually want to use.
+Co-Founder at **[Nexus Center](https://nexuscenter.co)** & Founder at **[Tindikei](https://tindikei.com)**.
 
-Founder at **[Nexus Center](https://nexuscenter.co)**.  
-Software Engineering · FIAP
-
-<br>
 
 ## Building
 
@@ -78,6 +74,6 @@ A simple way for businesses and partners to keep track of referrals and know wha
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/pedrofernandesklein) · [Nexus Center](https://nexuscenter.co) · [Email](mailto:pedrofernandesklein@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/pedrofernandesklein) · [Nexus Center](https://nexuscenter.co) · [Email](mailto:pedro.klein@nexuscenter.co)
 
 </div>
