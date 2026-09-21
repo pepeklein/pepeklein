@@ -50,7 +50,7 @@ A company I co-founded to build software where product, design, technology and b
 
 ### Nexus Gate
 
-A different take on condominium software, we bring management, access, security and residents into a unique experience.
+A different take on condominium software, we bring management, access, security and residents into one place.
 
 **[Learn more →](https://nexuscenter.co/produto/nexus-gate)**
 
